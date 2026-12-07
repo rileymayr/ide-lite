@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- App shell: an empty mount point (.app-root) that loads app.css and the deferred workers.js and app.js scripts. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IDE-lite</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="workers.js" defer></script>
+    <script src="ide-lite-user.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-root"></div>
+  </body>
+</html>
