@@ -12,7 +12,9 @@ needs no install and no server.
 
 To update, extract the new copy over the old one in the same folder.
 
-The download is five files (`workers.js` rarely changes). Python, R and charts are added from inside the app: open the user menu (bottom right), choose
-**Download Python and R Runtimes** and pick the `dist` folder. This needs internet access once
-(cdn.jsdelivr.net, files.pythonhosted.org and repo.r-wasm.org). Run it again after an update, or to
-retry failed files. The files go into `dist/vendor`.
+The release download is six files under `dist/` (`index.html`, `app.js`, `app.css`, `workers.js`,
+`manifest.js`, and `vendor/thesaurus.js`; `workers.js` rarely changes). Optional packs—Python, R,
+charts, DuckDB, formatters, and Typst PDF publishing—are added from inside the app: open the user
+menu (bottom right), choose **Download Python and R Runtimes** and pick the `dist` folder. This
+needs internet access once (`cdn.jsdelivr.net`, `files.pythonhosted.org`, and `repo.r-wasm.org`).
+Run it again after an update, or to retry failed files. The packs go into `dist/vendor`.
